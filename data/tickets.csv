@@ -1,0 +1,165 @@
+text,category
+I forgot my password and cannot log in to my laptop,access
+My account is locked after too many attempts,access
+Please reset my password for the HR system,access
+I cannot sign in to Microsoft 365 it says wrong password,access
+The authenticator app is not giving me a code since I changed phone,access
+MFA prompt never arrives on my phone,access
+Need access to the finance shared folder,access
+New starter on Monday needs an account and email,access
+Please remove access for a colleague who left the company,access
+My login works on the web but not on the desktop app,access
+I got a new phone and need to set up two factor again,access
+Account disabled message when I try to log in,access
+Can you give me permission to edit the team calendar,access
+Password expired and the change screen will not accept my new one,access
+I am locked out of the CRM,access
+Single sign on keeps sending me back to the login page,access
+My laptop will not turn on at all,hardware
+The screen is cracked after I dropped the laptop,hardware
+Battery only lasts twenty minutes,hardware
+Keyboard keys are not working some letters do nothing,hardware
+The laptop is very hot and the fan is loud,hardware
+My second monitor is not detected,hardware
+Docking station stopped charging the laptop,hardware
+The mouse cursor jumps around the screen,hardware
+Webcam shows a black picture in meetings,hardware
+Headset microphone is not picked up,hardware
+Laptop is extremely slow to start and freezes,hardware
+Blue screen appears every time I plug in the dock,hardware
+I spilled coffee on my keyboard,hardware
+The charger cable is damaged and sparks,hardware
+Need a replacement mouse and keyboard,hardware
+The touchpad stopped responding,hardware
+The wifi keeps dropping in the meeting room,network
+I cannot connect to the VPN from home,network
+Internet is very slow for everyone in the office,network
+No network connection on the second floor,network
+The VPN connects but I cannot reach the shared drive,network
+Wifi asks for a password again and rejects it,network
+Cannot reach any websites but Teams still works,network
+The whole office has lost internet,network
+Ethernet port at my desk is dead,network
+Video calls keep freezing because the connection is unstable,network
+Guest wifi is not working for our visitors,network
+I get a DNS error when opening the intranet,network
+Remote desktop to the server times out,network
+The connection drops every time I move between rooms,network
+Excel crashes when I open a large file,software
+Please install Adobe Acrobat on my laptop,software
+Teams will not start after the update,software
+I need a licence for Microsoft Project,software
+The accounting software shows an error on launch,software
+Word keeps freezing when I save,software
+Windows update has been stuck at thirty percent for hours,software
+Can you install Zoom for a client call tomorrow,software
+The app says my licence has expired,software
+Chrome keeps crashing on every page,software
+OneDrive is not syncing my files,software
+I need the new version of the design software,software
+Software install asks for an administrator password,software
+The CRM application is very slow after the upgrade,software
+Shared drive files open as read only,software
+My laptop needs updating it keeps asking me to restart,software
+I am not receiving any emails since this morning,email
+Emails I send are stuck in the outbox,email
+My mailbox is full and I cannot send,email
+Please create a shared mailbox for the sales team,email
+Outlook keeps asking for my password,email
+A client says my emails go to their spam,email
+I cannot see my colleague's calendar,email
+Need to set up an out of office reply for a colleague,email
+Email signature is missing on my phone,email
+Outlook search returns no results,email
+I deleted an important email by accident can it be restored,email
+Meeting invites are not showing in my calendar,email
+Please add me to the all staff distribution list,email
+Emails from one supplier never arrive,email
+Outlook will not open it stays on loading profile,email
+Mail on my phone stopped syncing,email
+The printer on the first floor is jammed,printer
+Printer shows offline on my laptop,printer
+My documents print with lines across the page,printer
+Cannot scan to email from the copier,printer
+The printer needs a new toner cartridge,printer
+Print jobs stay in the queue and nothing comes out,printer
+Please add the new printer to my computer,printer
+The printer prints blank pages,printer
+Scanner produces very dark images,printer
+The label printer is not recognised,printer
+Printing is very slow for large PDF files,printer
+The copier asks for a code I do not have,printer
+Paper tray error on the reception printer,printer
+Colour printing comes out pink,printer
+I received an email asking me to confirm my bank details,security
+I clicked a link in a suspicious email and entered my password,security
+There is a pop up saying my computer is infected,security
+Someone logged in to my account from another country,security
+I think I opened a phishing attachment,security
+My files have strange extensions and I cannot open them,security
+I lost my work laptop on the train,security
+My work phone was stolen last night,security
+An email pretending to be the director asks for gift cards,security
+Antivirus warning keeps appearing,security
+I found a USB stick in the car park and plugged it in,security
+A caller claiming to be from Microsoft asked for remote access,security
+I sent a customer list to the wrong person by mistake,security
+I got a text with a login code I did not request,security
+Unknown program installed itself on my laptop,security
+The browser redirects me to strange websites,security
+Cannot log in to the payroll portal it rejects my details,access
+Please unlock my account I typed the wrong password three times,access
+I need admin rights to the project folder for this week,access
+The door entry system login has stopped accepting my username,access
+My temporary password does not work on first login,access
+Contractor starting tomorrow needs a guest account,access
+I am asked to verify my identity every single time I sign in,access
+Change of name please update my username and display name,access
+Laptop screen flickers when I move the lid,hardware
+The laptop makes a clicking noise and will not boot,hardware
+USB ports on the left side have stopped working,hardware
+My monitor has no picture only a no signal message,hardware
+Speakers produce no sound even at full volume,hardware
+The laptop shuts down when I unplug the charger,hardware
+Desk phone handset has no dial tone,hardware
+Power button is stuck and the device will not start,hardware
+Internet cuts out every afternoon around three,network
+I am connected to wifi but nothing loads,network
+The VPN disconnects every ten minutes,network
+Our branch office cannot reach head office systems,network
+Wireless signal is very weak at the back of the building,network
+Cannot connect to the server it says network path not found,network
+Slow connection when working from home on the VPN,network
+The router lights are red and we have no connection,network
+Teams shows a blank white window,software
+I get an error code when opening the payroll application,software
+Please upgrade my laptop to the latest Windows version,software
+The PDF reader will not open any files,software
+Sage will not launch after last night's update,software
+Excel macros are disabled and I need them for a report,software
+The application freezes whenever I export a report,software
+Can I have Photoshop installed for the marketing work,software
+Emails are arriving hours late,email
+I cannot attach files to emails larger than a few megabytes,email
+My sent emails bounce back with an undeliverable message,email
+Please give my assistant access to my inbox and calendar,email
+The shared mailbox has disappeared from my Outlook,email
+Calendar shows the wrong time zone for all meetings,email
+I keep receiving the same email again and again,email
+Junk folder is catching genuine customer emails,email
+Printer is making a grinding noise and stops halfway,printer
+My print comes out on the wrong printer upstairs,printer
+The printer will not print double sided,printer
+Scans from the copier never arrive in my folder,printer
+Printer driver is unavailable message on Windows,printer
+Receipt printer at the front desk prints faded text,printer
+Need the plotter set up for large drawings,printer
+Photocopier shows a service code and will not copy,printer
+I received an invoice email that looks fake with a strange attachment,security
+A website asked me to install an update and now adverts appear everywhere,security
+My password was shared in a group chat by mistake,security
+A stranger followed staff into the office without a badge,security
+I think someone read my emails there are rules I did not create,security
+Got an alert about a sign in attempt I did not make,security
+My laptop bag was taken from my car,security
+A supplier emailed to say their bank account changed which seems suspicious,security
