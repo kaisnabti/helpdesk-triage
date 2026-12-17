@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Help desk queue{% endblock %}</title>
+<style>
+  :root { --ink:#1b2430; --soft:#5b6675; --line:#dfe4ea; --bg:#f5f7fa; --card:#fff; --accent:#1f5fbf; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.5 system-ui, sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:var(--ink); color:#fff; padding:14px 20px; }
+  header a { color:#fff; text-decoration:none; font-weight:600; }
+  main { max-width:960px; margin:0 auto; padding:20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:16px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-bottom:16px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 16px; }
+  .stat b { display:block; font-size:28px; }
+  .stat span { color:var(--soft); font-size:14px; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:13px; color:var(--soft); text-transform:uppercase; letter-spacing:.04em; }
+  .pill { display:inline-block; padding:2px 10px; border-radius:99px; font-size:13px; font-weight:600; }
+  .P1 { background:#fde2e1; color:#a1160f; } .P2 { background:#ffe8cc; color:#8a4b00; }
+  .P3 { background:#e3edfb; color:#1b4f9c; } .P4 { background:#e8ecef; color:#47525f; }
+  .late { color:#a1160f; font-weight:600; }
+  .note { background:#fff7db; border:1px solid #ecd58a; border-radius:8px; padding:8px 12px; margin:8px 0; }
+  textarea, input, select { width:100%; padding:10px; border:1px solid var(--line); border-radius:8px; font:inherit; }
+  button { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:10px 18px; font:inherit; font-weight:600; cursor:pointer; }
+  button.plain { background:#fff; color:var(--ink); border:1px solid var(--line); }
+  label { display:block; font-size:14px; color:var(--soft); margin:10px 0 4px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; align-items:end; }
+  .row > * { flex:1 1 160px; }
+  a { color:var(--accent); }
+  .wrap { overflow-x:auto; }
+</style>
+</head>
+<body>
+<header><a href="{{ url_for('index') }}">Help desk queue</a></header>
+<main>{% block body %}{% endblock %}</main>
+</body>
+</html>

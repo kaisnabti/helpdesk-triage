@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Ticket {{ t.id }}{% endblock %}
+{% block body %}
+<div class="card">
+  <p style="margin-top:0"><span class="pill {{ t.priority }}">{{ t.priority }}</span>
+     <strong>{{ t.category }}</strong> · ticket {{ t.id }} · {{ t.status }}</p>
+  <p style="font-size:18px">{{ t.text }}</p>
+  <p><small>From {{ t.requester }}, logged {{ t.created[:16].replace('T', ' ') }}.
+     Reply due <span class="{{ 'late' if t.due < now and t.status == 'open' }}">{{ t.due[:16].replace('T', ' ') }}</span>.</small></p>
+  {% if t.needs_review %}<div class="note">The system was not sure about the type. Please check it.</div>{% endif %}
+  {% if t.duplicate_of %}<div class="note">This looks like <a href="{{ url_for('ticket', ticket_id=t.duplicate_of) }}">ticket {{ t.duplicate_of }}</a>. It may be the same problem.</div>{% endif %}
+  {% if t.category == 'security' %}<div class="note">Security ticket: tell the security lead now.</div>{% endif %}
+  <p><small>Why: {{ t.reasons }}</small></p>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">First steps</h3>
+  <ol>{% for s in steps %}<li>{{ s }}</li>{% endfor %}</ol>
+  <h3>Suggested first reply</h3>
+  <p>{{ t.reply }}</p>
+</div>
+
+{% if t.status == 'open' %}
+<div class="card">
+  <form method="post" action="{{ url_for('update_ticket', ticket_id=t.id) }}">
+    <div class="row">
+      <div><label for="category">Type</label>
+        <select id="category" name="category">{% for c in categories %}<option {{ 'selected' if c == t.category }}>{{ c }}</option>{% endfor %}</select></div>
+      <div><label for="priority">Priority</label>
+        <select id="priority" name="priority">{% for p in ['P1','P2','P3','P4'] %}<option {{ 'selected' if p == t.priority }}>{{ p }}</option>{% endfor %}</select></div>
+      <div><button class="plain">Save changes</button></div>
+      <div><button name="close" value="1">Close ticket</button></div>
+    </div>
+  </form>
+</div>
+{% endif %}
+{% endblock %}

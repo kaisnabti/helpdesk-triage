@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="stats">
+  <div class="stat"><b>{{ stats.open }}</b><span>open</span></div>
+  <div class="stat"><b>{{ stats.p1 }}</b><span>P1 open</span></div>
+  <div class="stat"><b class="{{ 'late' if stats.late }}">{{ stats.late }}</b><span>past their deadline</span></div>
+  <div class="stat"><b>{{ stats.closed }}</b><span>closed</span></div>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0">Log a ticket</h2>
+  <form method="post" action="{{ url_for('new_ticket') }}">
+    <label for="requester">Who is asking</label>
+    <input id="requester" name="requester" placeholder="Sam Taylor">
+    <label for="text">What is the problem, in their words</label>
+    <textarea id="text" name="text" rows="3" required placeholder="I can't connect to the VPN from home and I have a client call at 2"></textarea>
+    <p><button>Sort this ticket</button></p>
+  </form>
+</div>
+
+<div class="card wrap">
+  <h2 style="margin-top:0">Queue, most urgent first</h2>
+  {% if tickets %}
+  <table>
+    <tr><th>#</th><th>Priority</th><th>Type</th><th>Problem</th><th>Reply due</th></tr>
+    {% for t in tickets %}
+    <tr>
+      <td><a href="{{ url_for('ticket', ticket_id=t.id) }}">{{ t.id }}</a></td>
+      <td><span class="pill {{ t.priority }}">{{ t.priority }}</span></td>
+      <td>{{ t.category }}{% if t.needs_review %} ?{% endif %}</td>
+      <td>{{ t.text[:90] }}{% if t.text|length > 90 %}…{% endif %}<br><small>{{ t.requester }}</small></td>
+      <td class="{{ 'late' if t.due < now }}">{{ t.due[5:16].replace('T', ' ') }}{% if t.due < now %} late{% endif %}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% else %}
+  <p>No open tickets.</p>
+  {% endif %}
+</div>
+{% endblock %}
